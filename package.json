@@ -1,0 +1,9 @@
+{
+  "name": "telegram-bot-base",
+  "version": "1.0.0",
+  "main": "bot.js",
+  "type": "commonjs",
+  "dependencies": {
+    "telegraf": "^4.16.0"
+  }
+}
